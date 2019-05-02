@@ -1,3 +1,4 @@
+# Parameters
 The actual version of TurboSearch contains the following options:
 ```
 optional arguments:
@@ -26,4 +27,26 @@ Word List Options:
   --sha256-search           Search for a SHA256 Hash version of each word (default: no)
   --hash-upper              In case of Hash Search be enabled, also search by Uppercase of Hash Hex Text (default: no)
 ```
+
+Lets see and understand each parameter and his impact on searching process.
+
+## Optional arguments
+In optional arguments has only help parameters, that will show the parameters list.
+
+## General Setting
+### -t [target url]
+Target URL is the base path to be tested.
+
+### -w [word list]
+Wordlist file. Each line of this file will be appended on target URL in order to find if exists or not.
+
+### -T [tasks]
+This parameter define how many concurrent threads will be used to test.
+
+### -o [output file]
+Path to log file, at this file will be written all screen messages.
+
+### -x [extensions]
+Comma separated list of extensions to be appended at each target + wordlist + extension.
+Independent if an extension(s) was provided the TurboSearch will test without extension, in other words, the TurboSearch will test each word without extension, and if an extension was provided, it will test with each extention too.
 
